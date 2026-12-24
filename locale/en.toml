@@ -1,6 +1,7 @@
 "manifest.description" = "This plugin provides quick links to an album's related web pages from the \"Plugin Tools\" menu."
-"manifest.long_description" = "This plugin provides quick links to an album's related web pages from the \"Plugin Tools\" menu. The types of links to be displayed are selected in the options settings page for the plugin.\n\n<!--\nTranslators, please add a line after this comment to credit your translation such as:\n\n*Translated by {your name}*\n-->\n"
+"manifest.long_description" = "This plugin provides quick links to an album's related web pages from the \"Plugin Tools\" menu. The types of links to be displayed are selected in the options settings page for the plugin."
 "manifest.name" = "Album Links"
+"manifest.translator" = "Translated by {your name}"
 
 "ui.action.album_links.title" = "Album links"
 "ui.dialog.no_albums.title" = "No Albums"

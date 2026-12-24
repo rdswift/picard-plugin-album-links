@@ -1,6 +1,7 @@
 "manifest.description" = "Ce plugin propose des liens rapides vers les pages Web associées à un album depuis le menu « Outils du plugin »."
 "manifest.long_description" = "Ce plugin propose des liens rapides vers les pages Web associées à un album depuis le menu « Outils du plugin ». Les types de liens à afficher sont sélectionnés dans la page des paramètres d'options du plugin."
 "manifest.name" = "Liens vers les albums"
+"manifest.translator" = "Traduit à l'aide de DeepL"
 
 "ui.action.album_links.title" = "Liens vers les albums"
 "ui.dialog.no_albums.title" = "Aucun album"
