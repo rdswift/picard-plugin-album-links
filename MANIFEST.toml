@@ -11,6 +11,7 @@ This plugin provides quick links to an album's related web pages from the "Plugi
 name = "Album Links"
 report_bugs_to = "https://github.com/rdswift/picard-plugin-album-links/issues"
 uuid = "4ade17f9-917b-49a4-8338-9bc4282f3ee9"
+interfaces = ["qt-gui"]
 
 [description_i18n]
 fr = "Ce plugin propose des liens rapides vers les pages Web associées à un album depuis le menu « Outils du plugin »."
